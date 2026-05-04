@@ -1,0 +1,31 @@
+report_id,pump,machine_id,date,issue_type,technician_notes,repair_action,downtime_hours,severity
+pump1_id_00_report_06,pump1,id_00,2024-11-27,Cavitation,"rattling sound, unstable flow, pressure fluctuation","Check suction pressure, remove air pockets, inspect inlet blockage.",6,Low
+pump1_id_00_report_10,pump1,id_00,2025-02-20,Seal leakage,"abnormal friction sound, reduced pressure, visible leakage near seal","Inspect seal area, replace damaged seal, verify installation pressure.",3,Medium
+pump1_id_00_report_08,pump1,id_00,2025-02-23,Seal leakage,"abnormal friction sound, reduced pressure, visible leakage near seal","Inspect seal area, replace damaged seal, verify installation pressure.",2,Medium
+pump1_id_00_report_09,pump1,id_00,2025-07-18,Loose mounting,"knocking sound, unstable vibration, machine movement",Tighten mounting bolts and inspect base foundation.,1,Low
+pump1_id_00_report_02,pump1,id_00,2025-08-21,Impeller damage,"irregular rotation sound, reduced pumping efficiency, vibration",Inspect impeller blades and replace damaged impeller if needed.,2,Low
+pump1_id_00_report_07,pump1,id_00,2025-10-07,Loose mounting,"knocking sound, unstable vibration, machine movement",Tighten mounting bolts and inspect base foundation.,8,High
+pump1_id_00_report_01,pump1,id_00,2026-01-04,Seal leakage,"abnormal friction sound, reduced pressure, visible leakage near seal","Inspect seal area, replace damaged seal, verify installation pressure.",1,High
+pump1_id_00_report_03,pump1,id_00,2026-01-14,Seal leakage,"abnormal friction sound, reduced pressure, visible leakage near seal","Inspect seal area, replace damaged seal, verify installation pressure.",8,High
+pump1_id_00_report_04,pump1,id_00,2026-01-29,Loose mounting,"knocking sound, unstable vibration, machine movement",Tighten mounting bolts and inspect base foundation.,6,Medium
+pump1_id_00_report_05,pump1,id_00,2026-03-29,Bearing wear,"grinding noise, vibration increase, high-frequency sound",Inspect and replace worn bearings. Check lubrication level.,1,Low
+pump3_id_02_report_02,pump3,id_02,2025-04-04,Bearing wear,"grinding noise, vibration increase, high-frequency sound",Inspect and replace worn bearings. Check lubrication level.,1,Medium
+pump3_id_02_report_09,pump3,id_02,2025-04-20,Misalignment,"continuous vibration, uneven mechanical noise, coupling wear",Realign motor and pump shaft. Inspect coupling condition.,2,Medium
+pump3_id_02_report_05,pump3,id_02,2025-07-02,Loose mounting,"knocking sound, unstable vibration, machine movement",Tighten mounting bolts and inspect base foundation.,8,High
+pump3_id_02_report_03,pump3,id_02,2025-08-01,Impeller damage,"irregular rotation sound, reduced pumping efficiency, vibration",Inspect impeller blades and replace damaged impeller if needed.,1,High
+pump3_id_02_report_07,pump3,id_02,2025-09-07,Bearing wear,"grinding noise, vibration increase, high-frequency sound",Inspect and replace worn bearings. Check lubrication level.,3,Low
+pump3_id_02_report_01,pump3,id_02,2025-09-20,Cavitation,"rattling sound, unstable flow, pressure fluctuation","Check suction pressure, remove air pockets, inspect inlet blockage.",3,Low
+pump3_id_02_report_10,pump3,id_02,2025-09-26,Impeller damage,"irregular rotation sound, reduced pumping efficiency, vibration",Inspect impeller blades and replace damaged impeller if needed.,8,Medium
+pump3_id_02_report_06,pump3,id_02,2025-10-14,Impeller damage,"irregular rotation sound, reduced pumping efficiency, vibration",Inspect impeller blades and replace damaged impeller if needed.,8,Low
+pump3_id_02_report_04,pump3,id_02,2025-12-22,Misalignment,"continuous vibration, uneven mechanical noise, coupling wear",Realign motor and pump shaft. Inspect coupling condition.,4,Low
+pump3_id_02_report_08,pump3,id_02,2026-01-15,Cavitation,"rattling sound, unstable flow, pressure fluctuation","Check suction pressure, remove air pockets, inspect inlet blockage.",4,Medium
+pump3_id_04_report_08,pump3,id_04,2025-03-19,Misalignment,"continuous vibration, uneven mechanical noise, coupling wear",Realign motor and pump shaft. Inspect coupling condition.,8,Medium
+pump3_id_04_report_07,pump3,id_04,2025-06-10,Loose mounting,"knocking sound, unstable vibration, machine movement",Tighten mounting bolts and inspect base foundation.,2,High
+pump3_id_04_report_03,pump3,id_04,2025-07-26,Misalignment,"continuous vibration, uneven mechanical noise, coupling wear",Realign motor and pump shaft. Inspect coupling condition.,8,High
+pump3_id_04_report_06,pump3,id_04,2025-07-28,Misalignment,"continuous vibration, uneven mechanical noise, coupling wear",Realign motor and pump shaft. Inspect coupling condition.,1,Low
+pump3_id_04_report_09,pump3,id_04,2025-07-31,Cavitation,"rattling sound, unstable flow, pressure fluctuation","Check suction pressure, remove air pockets, inspect inlet blockage.",2,Low
+pump3_id_04_report_10,pump3,id_04,2025-08-02,Seal leakage,"abnormal friction sound, reduced pressure, visible leakage near seal","Inspect seal area, replace damaged seal, verify installation pressure.",8,High
+pump3_id_04_report_02,pump3,id_04,2025-08-21,Cavitation,"rattling sound, unstable flow, pressure fluctuation","Check suction pressure, remove air pockets, inspect inlet blockage.",2,Medium
+pump3_id_04_report_05,pump3,id_04,2025-09-06,Bearing wear,"grinding noise, vibration increase, high-frequency sound",Inspect and replace worn bearings. Check lubrication level.,1,Medium
+pump3_id_04_report_04,pump3,id_04,2025-09-16,Loose mounting,"knocking sound, unstable vibration, machine movement",Tighten mounting bolts and inspect base foundation.,8,Medium
+pump3_id_04_report_01,pump3,id_04,2026-02-14,Seal leakage,"abnormal friction sound, reduced pressure, visible leakage near seal","Inspect seal area, replace damaged seal, verify installation pressure.",6,High

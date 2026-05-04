@@ -1,0 +1,20 @@
+{
+  "split": "test",
+  "n_samples": 3067,
+  "n_normal_ground_truth": 2713,
+  "n_abnormal_ground_truth": 354,
+  "roc_auc": 0.6377621037857064,
+  "pr_auc": 0.1759940840455652,
+  "risk_counts": {
+    "Normal": 2655,
+    "Warning": 309,
+    "Critical": 103
+  },
+  "thresholds": {
+    "threshold_warning": -0.020929279025504528,
+    "threshold_critical": 0.006662933499271378,
+    "calibration_method": "percentile",
+    "warning_percentile": 90.0,
+    "critical_percentile": 97.5
+  }
+}

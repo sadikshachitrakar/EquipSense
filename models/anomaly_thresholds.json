@@ -1,0 +1,7 @@
+{
+  "threshold_warning": -0.020929279025504528,
+  "threshold_critical": 0.006662933499271378,
+  "calibration_method": "percentile",
+  "warning_percentile": 90.0,
+  "critical_percentile": 97.5
+}
