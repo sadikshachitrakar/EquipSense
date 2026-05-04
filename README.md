@@ -1,6 +1,6 @@
-# Pump Predictive Maintenance — Web App
+# Pump Predictive Maintenance
 
-A capstone project that turns a sound recording of an industrial pump into an
+A web application that turns a sound recording of an industrial pump into an
 actionable maintenance recommendation. The training pipeline lives in
 `pump_predictive_maintenance.ipynb`; this repo is the deployment layer around
 the trained models.
