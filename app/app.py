@@ -194,7 +194,7 @@ def _render_analysis(file_path: Path, analysis: Dict[str, Any]) -> None:
 # ---------- page setup -----------------------------------------------------
 
 st.set_page_config(
-    page_title="Pump Predictive Maintenance",
+    page_title="Equipments Predictive Maintenance",
     page_icon="🛠️",
     layout="wide",
 )
@@ -209,9 +209,9 @@ st.markdown(
     unsafe_allow_html=True,
 )
 
-st.title("🛠️ Pump Predictive Maintenance")
+st.title("🛠️ EquipSense: Intelligent Predictive Maintenance Assistant for Industrial Equipment")
 st.caption(
-    "Acoustic monitoring for industrial pumps — upload, record live, or batch-analyse "
+    "Acoustic monitoring for industrial equipments — upload, record live, or batch-analyse "
     "audio clips and receive technician-ready maintenance guidance."
 )
 
